@@ -45,7 +45,7 @@ settings at the top of `config.php` (for a port, use `$DB_HOST = '127.0.0.1;port
 
 | Role     | Username | Password |
 |----------|----------|----------|
-| Admin    | `admin`  | `admin123` |
+| Admin    | `admin`  | `iluvdb` |
 | Customer | `omar`, `mona`, `youssef`, `sara`, `khaled`, `nour`, `hana` | `pass123` |
 
 New customers can also sign up from the **Register** page.
