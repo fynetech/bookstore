@@ -1,0 +1,20 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #222; }
+nav { background: #2c3e50; padding: 12px 20px; }
+nav strong { color: #fff; margin-right: 20px; }
+nav a { color: #ecf0f1; margin-right: 15px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 1100px; margin: 20px auto; background: #fff; padding: 20px 30px; border-radius: 4px; }
+h1 { margin-top: 0; font-size: 24px; }
+h2 { font-size: 18px; margin-top: 30px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; font-size: 14px; }
+th { background: #eee; }
+form.box label { display: block; margin-top: 10px; font-weight: bold; font-size: 14px; }
+form.box input, form.box select { padding: 6px; width: 320px; }
+form.inline { display: inline; }
+form.search input, form.search select { padding: 5px; margin-right: 8px; }
+button { padding: 6px 14px; cursor: pointer; margin-top: 10px; }
+td button { margin-top: 0; }
+.error { background: #fdecea; color: #a12622; padding: 8px 12px; border-radius: 3px; }
+.success { background: #e8f5e9; color: #1e6b2a; padding: 8px 12px; border-radius: 3px; }
+.muted { color: #777; font-size: 13px; }
